@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="RedactionApi.Tests/RedactionApi.Tests.csproj" />
+  <Project Path="RedactionApi/RedactionApi.csproj" />
+</Solution>
