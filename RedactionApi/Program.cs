@@ -52,12 +52,3 @@ app.Use(async (context, next) =>
 app.MapRedactionEndpoints();
 
 app.Run();
-
-
-// todo
-// - add the options monitor for runtime configuration
-// - ensure that the logging middleware only acts on the POST redact endpoint
-// - README documentation
-// - ensure this is sufficently commented
-// - documentation for design decisions around case sensitivity, words such as dog's, or hyphenated words etc. and that this would usually be clarified all I am aware of the practical limitation with them being away on holiday
-// - formatting and code cleanup
