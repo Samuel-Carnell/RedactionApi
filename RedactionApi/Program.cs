@@ -32,7 +32,14 @@ builder.Services
 builder.Services.AddTransient<IRedactionService>(serviceProvider =>
 {
     var words = builder.Configuration.GetSection("redactedWords").Get<List<string>>();
-    return new RedactionService(words!);
+    if (words is null)
+    {
+        throw new InvalidOperationException(
+            "RedactionService requires a non-null list of words in configuration ('redactedWords')."
+        );
+    }
+
+    return new RedactionService(words);
 });
 builder.Host.UseSerilog();
 

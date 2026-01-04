@@ -4,7 +4,7 @@ namespace RedactionApi.Services;
 
 public sealed class RedactionService : IRedactionService
 {
-    private Regex _redactionPattern;
+    private readonly Regex _redactionPattern;
 
     public RedactionService(IEnumerable<string> words)
     {
